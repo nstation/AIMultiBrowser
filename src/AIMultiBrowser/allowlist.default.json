@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "comment": "アプリ内でのトップレベルのページ移動を許可するドメイン。サブドメインも許可されます。",
+  "domains": [
+    "chatgpt.com",
+    "openai.com",
+    "auth.openai.com",
+    "claude.ai",
+    "claude.com",
+    "anthropic.com",
+    "gemini.google.com",
+    "consent.google.com",
+    "accounts.google.com",
+    "accounts.google.co.jp",
+    "accounts.youtube.com",
+    "login.microsoftonline.com",
+    "login.live.com",
+    "appleid.apple.com",
+    "checkout.stripe.com",
+    "pay.openai.com"
+  ]
+}
